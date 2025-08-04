@@ -1,0 +1,106 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #ece5dd;
+    padding: 30px 10px;
+    margin: 0;
+}
+
+h3 {
+    text-align: center;
+    color: #075e54;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+form {
+    display: inline-block;
+    margin-top: 8px;
+}
+
+.chats {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.chats p {
+    margin: 6px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.chats p:first-child {
+    font-weight: bold;
+    color: #075e54;
+}
+
+.msg {
+    background-color: #d4f8c4;
+    padding: 15px;
+    border-radius: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.msg p {
+    margin: 0;
+    font-weight: 600;
+    color: #075e54;
+    flex: 1;
+}
+
+.msg form {
+    margin-left: 15px;
+}
+
+.msg button {
+    padding: 5px 12px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+hr {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+.chats .timestamp {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #666;
+}
+.new-chat-btn {
+    display: inline-block;
+    background-color: #075e54;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.new-chat-btn:hover {
+    background-color: #064c47;
+}
+.new-chat-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}

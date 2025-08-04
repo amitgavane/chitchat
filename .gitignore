@@ -1,0 +1,8 @@
+# Ignore node_modules folder
+node_modules/
+
+# OS-specific files (optional)
+.DS_Store
+
+# Ignore env files (optional if you use environment variables)
+.env
